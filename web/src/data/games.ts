@@ -24,7 +24,7 @@ export const GAMES: GameItem[] = [
     title: "Fighter RPG Showdown 3D",
     tagline: "2.5D arcade brawler · empire map",
     description:
-      "Street-fighter energy with RPG leveling. Claim territories, spend STR / DEX / CON / SPI, and knock rivals off the board.",
+      "Neon Street-Fighter-style bouts with shark fighters, RPG leveling, and an empire map. Claim tiles, spend STR / DEX / CON / SPI, and clear the board.",
     status: "playable",
     stack: ["Three.js", "TypeScript", "Vite"],
     accent: "#ffd400",
@@ -37,7 +37,7 @@ export const GAMES: GameItem[] = [
     title: "Arena RPG",
     tagline: "Arena combat · progression lab",
     description:
-      "Deep arena fighter RPG experiments from the Fishbowl C++ lab — still climbing toward a public build.",
+      "C++ arena fighter RPG from the Fishbowl lab — deeper combat systems and progression loops on the way to a public build.",
     status: "coming-soon",
     stack: ["C++", "RPG"],
     accent: "#ff2bd6",
@@ -50,7 +50,7 @@ export const GAMES: GameItem[] = [
     title: "N.A.M.E.C",
     tagline: "Co-op fantasy survival · UE5",
     description:
-      "Up to four players explore, dig, craft through Jobs, trade with kingdoms, and take on Souls-like bosses in one hand-authored world.",
+      "Up to four players in split-screen or LAN explore one hand-authored world, dig and build, craft through Jobs, trade with six race kingdoms, and fight Souls-like bosses.",
     status: "prototype",
     stack: ["Unreal Engine 5", "C++", "Co-op"],
     accent: "#2de2e6",
