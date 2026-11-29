@@ -100,7 +100,7 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
             "biz-asf",
             "A Shark's Fishbowl",
             "Creative studio & media lab",
-            "Flagship brand for courses, music videos, cooking drops, DIY builds, and experimental software.",
+            "Home base for ASF content — courses, music videos, cooking drops, DIY builds, and experimental software under one neon roof.",
             "Studio",
             Some("https://github.com/asharksfishbowl/asf-studio"),
             "#ff2bd6",
@@ -109,7 +109,7 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
             "biz-pp",
             "Precious Plastic Lab",
             "Recycle. Remake. Remix.",
-            "Maker-focused sustainability experiments and workshop content around circular materials.",
+            "Workshop recipes and maker experiments that turn scrap plastic into new objects, tools, and teaching kits.",
             "Impact",
             Some("https://github.com/asharksfishbowl/precious-plastic-lab"),
             "#2de2e6",
@@ -118,7 +118,7 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
             "biz-courses",
             "ASF Courses",
             "Ship skills, not slides",
-            "Hands-on software and creative courses that turn viewers into builders.",
+            "Project-based software and creative courses built to leave you with something running, not a binder of notes.",
             "Education",
             Some("https://github.com/asharksfishbowl/asf-courses"),
             "#f7b32b",
@@ -127,7 +127,7 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
             "biz-music",
             "Neon Signal Records",
             "Synthwave & soundtrack drops",
-            "Original music and video collaborations from the Fishbowl night drive.",
+            "Original synthwave, soundtrack cues, and night-drive collabs from the Fishbowl listening room.",
             "Music",
             Some("https://github.com/asharksfishbowl/neon-signal-records"),
             "#b967ff",
@@ -146,7 +146,7 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
         (
             "p-kilimanjaro",
             "Kilimanjaro",
-            "Synthwave portfolio for A Shark's Fishbowl — TypeScript, Rust, Python, SQLite, and neon deck.gl.",
+            "Live synthwave hub for A Shark's Fishbowl — React/Rsbuild front end, Rust + Python APIs, SQLite, Three.js hero, and a neon deck.gl map.",
             r#"["TypeScript","Rust","Python","SQLite","deck.gl"]"#,
             2026,
             "Platform",
@@ -155,7 +155,7 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
         (
             "p-swarm-hunter",
             "Swarm Hunter",
-            "Hunt and analyze swarms for signal, intelligence, and donation opportunities.",
+            "Agent toolkit that finds, scores, and milks online swarms for signal, leads, and donation opportunities.",
             r#"["TypeScript"]"#,
             2026,
             "Agent",
@@ -164,7 +164,7 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
         (
             "p-armada",
             "Armada",
-            "Small-language-model trainer and agent creator with its own harness wrapping the whole stack.",
+            "Small-language-model trainer and agent factory with a shared harness that wires training, tools, and runtime together.",
             r#"["TypeScript","ML","Agents"]"#,
             2026,
             "AI",
@@ -173,7 +173,7 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
         (
             "p-707468747768",
             "707468747768",
-            "A special project for the world — experimental Python build from the Fishbowl lab.",
+            "Experimental Python build from the Fishbowl lab — a coded thank-you project aimed at the wider world.",
             r#"["Python"]"#,
             2026,
             "Experiment",
@@ -182,7 +182,7 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
         (
             "p-dealsniper",
             "DealSniper",
-            "Scans retail markets and surfaces the best deals based on user preferences.",
+            "Retail deal radar that watches multiple markets and ranks finds against your price and preference rules.",
             r#"["TypeScript"]"#,
             2026,
             "Tool",
@@ -191,7 +191,7 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
         (
             "p-lmc-theater",
             "LMC Theater",
-            "Theater experience build — showtimes, stages, and neon house lights.",
+            "Interactive theater experience — showtimes, stages, and house-light cues for a neon night at the venue.",
             r#"["TypeScript"]"#,
             2026,
             "Experience",
@@ -200,11 +200,11 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
         (
             "p-fighter-rpg",
             "Fighter RPG Showdown 3D",
-            "Playable Three.js 2.5D fighter with XP, stats, and an empire map — hosted at /fighter.",
+            "Playable Three.js 2.5D brawler with shark fighters, XP/stats, and an empire map — live at /arena.",
             r#"["TypeScript","Three.js","Vite"]"#,
             2026,
             "Game",
-            Some("/fighter/"),
+            Some("/arena/"),
         ),
     ];
 

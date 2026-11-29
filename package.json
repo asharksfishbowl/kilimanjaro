@@ -2,7 +2,7 @@
   "name": "kilimanjaro",
   "version": "1.0.0",
   "private": true,
-  "description": "A Shark's Fishbowl synthwave portfolio — TypeScript, Rust, Python, SQLite, deck.gl",
+  "description": "Live synthwave hub for A Shark's Fishbowl — React/Rsbuild, Rust + Python APIs, SQLite, Three.js, deck.gl (asharksfishbowl.com)",
   "scripts": {
     "dev": "npm --prefix web run dev",
     "build": "npm --prefix web run build",

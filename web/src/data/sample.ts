@@ -93,7 +93,7 @@ export const SAMPLE_SITE: SitePayload = {
       name: "A Shark's Fishbowl",
       tagline: "Creative studio & media lab",
       description:
-        "Flagship brand for courses, music videos, cooking drops, DIY builds, and experimental software.",
+        "Home base for ASF content — courses, music videos, cooking drops, DIY builds, and experimental software under one neon roof.",
       category: "Studio",
       url: "https://github.com/asharksfishbowl/asf-studio",
       accent: "#ff2bd6",
@@ -103,7 +103,7 @@ export const SAMPLE_SITE: SitePayload = {
       name: "Precious Plastic Lab",
       tagline: "Recycle. Remake. Remix.",
       description:
-        "Maker-focused sustainability experiments and workshop content around circular materials.",
+        "Workshop recipes and maker experiments that turn scrap plastic into new objects, tools, and teaching kits.",
       category: "Impact",
       url: "https://github.com/asharksfishbowl/precious-plastic-lab",
       accent: "#2de2e6",
@@ -113,7 +113,7 @@ export const SAMPLE_SITE: SitePayload = {
       name: "ASF Courses",
       tagline: "Ship skills, not slides",
       description:
-        "Hands-on software and creative courses that turn viewers into builders.",
+        "Project-based software and creative courses built to leave you with something running, not a binder of notes.",
       category: "Education",
       url: "https://github.com/asharksfishbowl/asf-courses",
       accent: "#f7b32b",
@@ -123,7 +123,7 @@ export const SAMPLE_SITE: SitePayload = {
       name: "Neon Signal Records",
       tagline: "Synthwave & soundtrack drops",
       description:
-        "Original music and video collaborations from the Fishbowl night drive.",
+        "Original synthwave, soundtrack cues, and night-drive collabs from the Fishbowl listening room.",
       category: "Music",
       url: "https://github.com/asharksfishbowl/neon-signal-records",
       accent: "#b967ff",
@@ -134,7 +134,7 @@ export const SAMPLE_SITE: SitePayload = {
       id: "p-kilimanjaro",
       title: "Kilimanjaro",
       summary:
-        "Synthwave portfolio for A Shark's Fishbowl — TypeScript, Rust, Python, SQLite, and neon deck.gl.",
+        "Live synthwave hub for A Shark's Fishbowl — React/Rsbuild front end, Rust + Python APIs, SQLite, Three.js hero, and a neon deck.gl map.",
       stack: ["TypeScript", "Rust", "Python", "SQLite", "deck.gl"],
       year: 2026,
       kind: "Platform",
@@ -144,7 +144,7 @@ export const SAMPLE_SITE: SitePayload = {
       id: "p-swarm-hunter",
       title: "Swarm Hunter",
       summary:
-        "Hunt and analyze swarms for signal, intelligence, and donation opportunities.",
+        "Agent toolkit that finds, scores, and milks online swarms for signal, leads, and donation opportunities.",
       stack: ["TypeScript"],
       year: 2026,
       kind: "Agent",
@@ -154,7 +154,7 @@ export const SAMPLE_SITE: SitePayload = {
       id: "p-armada",
       title: "Armada",
       summary:
-        "Small-language-model trainer and agent creator with its own harness wrapping the whole stack.",
+        "Small-language-model trainer and agent factory with a shared harness that wires training, tools, and runtime together.",
       stack: ["TypeScript", "ML", "Agents"],
       year: 2026,
       kind: "AI",
@@ -163,7 +163,8 @@ export const SAMPLE_SITE: SitePayload = {
     {
       id: "p-707468747768",
       title: "707468747768",
-      summary: "A special project for the world — experimental Python build from the Fishbowl lab.",
+      summary:
+        "Experimental Python build from the Fishbowl lab — a coded thank-you project aimed at the wider world.",
       stack: ["Python"],
       year: 2026,
       kind: "Experiment",
@@ -173,7 +174,7 @@ export const SAMPLE_SITE: SitePayload = {
       id: "p-dealsniper",
       title: "DealSniper",
       summary:
-        "Scans retail markets and surfaces the best deals based on user preferences.",
+        "Retail deal radar that watches multiple markets and ranks finds against your price and preference rules.",
       stack: ["TypeScript"],
       year: 2026,
       kind: "Tool",
@@ -182,7 +183,8 @@ export const SAMPLE_SITE: SitePayload = {
     {
       id: "p-lmc-theater",
       title: "LMC Theater",
-      summary: "Theater experience build — showtimes, stages, and neon house lights.",
+      summary:
+        "Interactive theater experience — showtimes, stages, and house-light cues for a neon night at the venue.",
       stack: ["TypeScript"],
       year: 2026,
       kind: "Experience",
@@ -192,7 +194,7 @@ export const SAMPLE_SITE: SitePayload = {
       id: "p-fighter-rpg",
       title: "Fighter RPG Showdown 3D",
       summary:
-        "Playable Three.js 2.5D fighter with XP, stats, and an empire map — hosted at /arena.",
+        "Playable Three.js 2.5D brawler with shark fighters, XP/stats, and an empire map — live at /arena.",
       stack: ["TypeScript", "Three.js", "Vite"],
       year: 2026,
       kind: "Game",
