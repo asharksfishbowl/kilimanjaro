@@ -1,4 +1,4 @@
-/** Neon Signal Records — GitHub release downloads (desktop DAW + mobile player). */
+/** Neon Signal Records — GitHub release downloads (desktop DAW + mobile DAW). */
 
 export type NsrDownload = {
   id: string;
@@ -10,58 +10,58 @@ export type NsrDownload = {
 };
 
 export const NSR_RELEASE = {
-  version: "0.1.1",
-  tag: "v0.1.1",
+  version: "0.2.0",
+  tag: "v0.2.0",
   title: "Neon Signal Records",
-  tagline: "Desktop DAW · mobile player",
+  tagline: "Desktop DAW · mobile session DAW",
   description:
-    "Compose on the desktop DAW, or grab the standalone Android / iOS player for the Am → F → C → G demo — no desktop install required on your phone.",
+    "Full session workflow on phone and desktop — launch clips, edit steps, mix levels, bounce WAV. Desktop adds SoundFont engines and hardware MIDI; mobile runs standalone.",
   repoUrl: "https://github.com/asharksfishbowl/neon-signal-records",
-  releaseUrl: "https://github.com/asharksfishbowl/neon-signal-records/releases/tag/v0.1.1",
+  releaseUrl: "https://github.com/asharksfishbowl/neon-signal-records/releases/tag/v0.2.0",
 } as const;
 
 const BASE =
-  "https://github.com/asharksfishbowl/neon-signal-records/releases/download/v0.1.1";
+  "https://github.com/asharksfishbowl/neon-signal-records/releases/download/v0.2.0";
 
 export const NSR_DOWNLOADS: NsrDownload[] = [
   {
     id: "macos",
     platform: "macOS",
     label: "Download for macOS",
-    filename: "NeonSignalRecords-0.1.1-macos.dmg",
-    href: `${BASE}/NeonSignalRecords-0.1.1-macos.dmg`,
+    filename: "NeonSignalRecords-0.2.0-macos.dmg",
+    href: `${BASE}/NeonSignalRecords-0.2.0-macos.dmg`,
     group: "desktop",
   },
   {
     id: "windows",
     platform: "Windows",
     label: "Download for Windows",
-    filename: "NeonSignalRecords-0.1.1-windows-x64.zip",
-    href: `${BASE}/NeonSignalRecords-0.1.1-windows-x64.zip`,
+    filename: "NeonSignalRecords-0.2.0-windows-x64.zip",
+    href: `${BASE}/NeonSignalRecords-0.2.0-windows-x64.zip`,
     group: "desktop",
   },
   {
     id: "linux",
     platform: "Linux",
     label: "Download for Linux",
-    filename: "NeonSignalRecords-0.1.1-linux-x86_64.tar.gz",
-    href: `${BASE}/NeonSignalRecords-0.1.1-linux-x86_64.tar.gz`,
+    filename: "NeonSignalRecords-0.2.0-linux-x86_64.tar.gz",
+    href: `${BASE}/NeonSignalRecords-0.2.0-linux-x86_64.tar.gz`,
     group: "desktop",
   },
   {
     id: "android",
     platform: "Android",
     label: "Download for Android",
-    filename: "NeonSignalRecords-0.1.1-android.apk",
-    href: `${BASE}/NeonSignalRecords-0.1.1-android.apk`,
+    filename: "NeonSignalRecords-0.2.0-android.apk",
+    href: `${BASE}/NeonSignalRecords-0.2.0-android.apk`,
     group: "mobile",
   },
   {
     id: "ios",
     platform: "iOS",
     label: "Download for iOS",
-    filename: "NeonSignalRecords-0.1.1-ios.zip",
-    href: `${BASE}/NeonSignalRecords-0.1.1-ios.zip`,
+    filename: "NeonSignalRecords-0.2.0-ios.zip",
+    href: `${BASE}/NeonSignalRecords-0.2.0-ios.zip`,
     group: "mobile",
   },
 ];

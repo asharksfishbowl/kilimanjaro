@@ -55,8 +55,8 @@ export function Music({ tracks, clips }: Props) {
       <div className="section-head">
         <h2>Music</h2>
         <p>
-          Desktop DAW + mobile player downloads, a featured Spotify album, and Fishbowl neon
-          night-drive drops.
+          Desktop + mobile DAW downloads, a featured Spotify album, and Fishbowl neon night-drive
+          drops.
         </p>
       </div>
 
@@ -77,7 +77,7 @@ export function Music({ tracks, clips }: Props) {
               />
             ))}
           </div>
-          <p className="nsr-group-label">Mobile player</p>
+          <p className="nsr-group-label">Mobile DAW</p>
           <div className="nsr-actions">
             {NSR_DOWNLOADS.filter((dl) => dl.group === "mobile").map((dl) => (
               <DownloadButton
