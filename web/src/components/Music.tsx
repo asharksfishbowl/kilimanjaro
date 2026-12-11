@@ -1,3 +1,4 @@
+import { useState } from "react";
 import type { MusicClip, Track } from "../data/sample";
 import { NSR_DOWNLOADS, NSR_RELEASE } from "../data/neonSignal";
 
@@ -22,6 +23,7 @@ function formatDuration(sec: number) {
 
 export function Music({ tracks, clips }: Props) {
   const listTracks = tracks.filter((t) => t.id !== "t-spotify-album");
+  const [activeDownload, setActiveDownload] = useState<string | null>(null);
 
   return (
     <section className="section" id="music">
@@ -39,12 +41,17 @@ export function Music({ tracks, clips }: Props) {
           <p className="nsr-tagline">{NSR_RELEASE.tagline}</p>
           <p>{NSR_RELEASE.description}</p>
           <div className="nsr-actions">
-            {NSR_DOWNLOADS.map((dl, i) => (
+            {NSR_DOWNLOADS.map((dl) => (
               <a
                 key={dl.id}
-                className={i === 0 ? "btn btn-primary" : "btn btn-ghost"}
+                className={
+                  activeDownload === dl.id ? "btn btn-primary" : "btn btn-ghost"
+                }
                 href={dl.href}
                 download={dl.filename}
+                aria-pressed={activeDownload === dl.id}
+                onPointerDown={() => setActiveDownload(dl.id)}
+                onClick={() => setActiveDownload(dl.id)}
               >
                 {dl.label}
               </a>
@@ -61,7 +68,10 @@ export function Music({ tracks, clips }: Props) {
         </div>
         <ul className="nsr-platforms" aria-label="Supported platforms">
           {NSR_DOWNLOADS.map((dl) => (
-            <li key={dl.id}>
+            <li
+              key={dl.id}
+              className={activeDownload === dl.id ? "is-active" : undefined}
+            >
               <span className="nsr-platform-name">{dl.platform}</span>
               <span className="nsr-platform-file">{dl.filename}</span>
             </li>
