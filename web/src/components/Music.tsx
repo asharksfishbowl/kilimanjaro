@@ -30,7 +30,8 @@ export function Music({ tracks, clips }: Props) {
       <div className="section-head">
         <h2>Music</h2>
         <p>
-          Desktop DAW downloads, a featured Spotify album, and Fishbowl neon night-drive drops.
+          Desktop DAW + mobile player downloads, a featured Spotify album, and Fishbowl neon
+          night-drive drops.
         </p>
       </div>
 
@@ -40,8 +41,27 @@ export function Music({ tracks, clips }: Props) {
           <h3>{NSR_RELEASE.title}</h3>
           <p className="nsr-tagline">{NSR_RELEASE.tagline}</p>
           <p>{NSR_RELEASE.description}</p>
+          <p className="nsr-group-label">Desktop DAW</p>
           <div className="nsr-actions">
-            {NSR_DOWNLOADS.map((dl) => (
+            {NSR_DOWNLOADS.filter((dl) => dl.group === "desktop").map((dl) => (
+              <a
+                key={dl.id}
+                className={
+                  activeDownload === dl.id ? "btn btn-primary" : "btn btn-ghost"
+                }
+                href={dl.href}
+                download={dl.filename}
+                aria-pressed={activeDownload === dl.id}
+                onPointerDown={() => setActiveDownload(dl.id)}
+                onClick={() => setActiveDownload(dl.id)}
+              >
+                {dl.label}
+              </a>
+            ))}
+          </div>
+          <p className="nsr-group-label">Mobile player</p>
+          <div className="nsr-actions">
+            {NSR_DOWNLOADS.filter((dl) => dl.group === "mobile").map((dl) => (
               <a
                 key={dl.id}
                 className={
@@ -72,7 +92,10 @@ export function Music({ tracks, clips }: Props) {
               key={dl.id}
               className={activeDownload === dl.id ? "is-active" : undefined}
             >
-              <span className="nsr-platform-name">{dl.platform}</span>
+              <span className="nsr-platform-name">
+                {dl.platform}
+                {dl.group === "mobile" ? " · mobile" : ""}
+              </span>
               <span className="nsr-platform-file">{dl.filename}</span>
             </li>
           ))}

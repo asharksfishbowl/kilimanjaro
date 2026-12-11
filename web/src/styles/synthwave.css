@@ -386,6 +386,16 @@ img {
   max-width: 42ch;
 }
 
+.nsr-group-label {
+  margin: 1.1rem 0 0.55rem !important;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--neon-mint) !important;
+  max-width: none !important;
+}
+
 .nsr-actions {
   display: flex;
   flex-wrap: wrap;

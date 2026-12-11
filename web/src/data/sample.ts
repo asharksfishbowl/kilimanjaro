@@ -123,7 +123,7 @@ export const SAMPLE_SITE: SitePayload = {
       name: "Neon Signal Records",
       tagline: "Synthwave DAW & soundtrack drops",
       description:
-        "Desktop DAW for macOS, Windows, and Linux — compose, sequence MIDI, render WAVs — plus synthwave and night-drive collabs from the Fishbowl listening room. Downloads live on this site.",
+        "Desktop DAW for macOS, Windows, and Linux, plus a standalone Android / iOS player for the Am → F → C → G demo. Downloads live on this site.",
       category: "Music",
       url: "https://github.com/asharksfishbowl/neon-signal-records",
       accent: "#b967ff",
@@ -144,11 +144,11 @@ export const SAMPLE_SITE: SitePayload = {
       id: "p-neon-signal",
       title: "Neon Signal Records",
       summary:
-        "Cross-platform desktop DAW (Rust · egui) with MIDI sequencing, FluidSynth playback, and offline WAV render. v0.1.0 builds for macOS, Windows, and Linux.",
-      stack: ["Rust", "egui", "cpal", "oxisynth"],
+        "Desktop DAW (Rust · egui) plus standalone Android / iOS player. MIDI sequencing, FluidSynth, offline WAV render, and the Am → F → C → G mobile demo.",
+      stack: ["Rust", "egui", "Capacitor", "Android", "iOS"],
       year: 2026,
       kind: "App",
-      href: "https://github.com/asharksfishbowl/neon-signal-records/releases/tag/v0.1.0",
+      href: "https://github.com/asharksfishbowl/neon-signal-records/releases/tag/v0.1.1",
     },
     {
       id: "p-swarm-hunter",
