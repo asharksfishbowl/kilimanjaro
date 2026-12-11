@@ -126,8 +126,8 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
         (
             "biz-music",
             "Neon Signal Records",
-            "Synthwave & soundtrack drops",
-            "Original synthwave, soundtrack cues, and night-drive collabs from the Fishbowl listening room.",
+            "Synthwave DAW & soundtrack drops",
+            "Desktop DAW for macOS, Windows, and Linux — compose, sequence MIDI, render WAVs — plus synthwave and night-drive collabs from the Fishbowl listening room. Downloads live on this site.",
             "Music",
             Some("https://github.com/asharksfishbowl/neon-signal-records"),
             "#b967ff",
@@ -151,6 +151,15 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
             2026,
             "Platform",
             Some("https://github.com/asharksfishbowl/kilimanjaro"),
+        ),
+        (
+            "p-neon-signal",
+            "Neon Signal Records",
+            "Cross-platform desktop DAW (Rust · egui) with MIDI sequencing, FluidSynth playback, and offline WAV render. v0.1.0 builds for macOS, Windows, and Linux.",
+            r#"["Rust","egui","cpal","oxisynth"]"#,
+            2026,
+            "App",
+            Some("https://github.com/asharksfishbowl/neon-signal-records/releases/tag/v0.1.0"),
         ),
         (
             "p-swarm-hunter",

@@ -7,6 +7,7 @@ const LINKS = [
   { href: "#map", label: "Neon Map" },
   { href: "#youtube", label: "YouTube" },
   { href: "#music", label: "Music" },
+  { href: "#neon-signal", label: "DAW" },
   { href: "#contact", label: "Contact" },
 ];
 

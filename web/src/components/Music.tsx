@@ -1,4 +1,5 @@
 import type { MusicClip, Track } from "../data/sample";
+import { NSR_DOWNLOADS, NSR_RELEASE } from "../data/neonSignal";
 
 type Props = {
   tracks: Track[];
@@ -27,8 +28,45 @@ export function Music({ tracks, clips }: Props) {
       <div className="section-head">
         <h2>Music</h2>
         <p>
-          Featured album on Spotify, plus synthwave night drives and Fishbowl neon drops.
+          Desktop DAW downloads, a featured Spotify album, and Fishbowl neon night-drive drops.
         </p>
+      </div>
+
+      <div className="nsr-download" id="neon-signal">
+        <div className="nsr-download-copy">
+          <p className="nsr-kicker">Release · {NSR_RELEASE.tag}</p>
+          <h3>{NSR_RELEASE.title}</h3>
+          <p className="nsr-tagline">{NSR_RELEASE.tagline}</p>
+          <p>{NSR_RELEASE.description}</p>
+          <div className="nsr-actions">
+            {NSR_DOWNLOADS.map((dl, i) => (
+              <a
+                key={dl.id}
+                className={i === 0 ? "btn btn-primary" : "btn btn-ghost"}
+                href={dl.href}
+                download={dl.filename}
+              >
+                {dl.label}
+              </a>
+            ))}
+            <a
+              className="btn btn-ghost"
+              href={NSR_RELEASE.releaseUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              All releases
+            </a>
+          </div>
+        </div>
+        <ul className="nsr-platforms" aria-label="Supported platforms">
+          {NSR_DOWNLOADS.map((dl) => (
+            <li key={dl.id}>
+              <span className="nsr-platform-name">{dl.platform}</span>
+              <span className="nsr-platform-file">{dl.filename}</span>
+            </li>
+          ))}
+        </ul>
       </div>
 
       <div className="spotify-feature">

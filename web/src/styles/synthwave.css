@@ -339,6 +339,89 @@ img {
   }
 }
 
+.nsr-download {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 1.75rem;
+  align-items: center;
+  margin-bottom: 2.5rem;
+  padding: 1.5rem 0 2rem;
+  border-bottom: 1px solid rgba(185, 103, 255, 0.28);
+  background:
+    radial-gradient(ellipse 70% 80% at 0% 50%, rgba(185, 103, 255, 0.12), transparent 55%),
+    linear-gradient(90deg, rgba(185, 103, 255, 0.06), transparent 65%);
+}
+
+.nsr-kicker {
+  font-family: var(--font-display);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: var(--neon-lilac);
+  margin: 0 0 0.65rem;
+}
+
+.nsr-download-copy h3 {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 3.2vw, 2.1rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text);
+  text-shadow: 0 0 18px rgba(185, 103, 255, 0.35);
+}
+
+.nsr-tagline {
+  margin: 0 0 0.85rem !important;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--neon-cyan) !important;
+}
+
+.nsr-download-copy p {
+  color: var(--muted);
+  margin: 0 0 1.35rem;
+  max-width: 42ch;
+}
+
+.nsr-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.nsr-platforms {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.nsr-platforms li {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.85rem 1rem;
+  border-left: 2px solid var(--neon-lilac);
+  background: linear-gradient(90deg, rgba(185, 103, 255, 0.1), transparent 80%);
+}
+
+.nsr-platform-name {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--neon-lilac);
+}
+
+.nsr-platform-file {
+  font-size: 0.85rem;
+  color: var(--muted);
+  word-break: break-all;
+}
+
 .spotify-feature {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
@@ -1048,6 +1131,16 @@ img {
   .neon-bubble {
     width: 6px;
     height: 6px;
+  }
+
+  .nsr-download {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .nsr-actions {
+    flex-direction: column;
+    align-items: stretch;
   }
 
   .spotify-feature {
