@@ -127,7 +127,7 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
             "biz-music",
             "Neon Signal Records",
             "Synthwave DAW & soundtrack drops",
-            "Desktop DAW for macOS, Windows, and Linux — compose, sequence MIDI, render WAVs — plus synthwave and night-drive collabs from the Fishbowl listening room. Downloads live on this site.",
+            "Desktop DAW for macOS, Windows, and Linux, plus a standalone Android / iOS player for the Am → F → C → G demo. Downloads live on this site.",
             "Music",
             Some("https://github.com/asharksfishbowl/neon-signal-records"),
             "#b967ff",
