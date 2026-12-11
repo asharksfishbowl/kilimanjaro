@@ -402,6 +402,31 @@ img {
   gap: 0.75rem;
 }
 
+.nsr-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+.os-icon {
+  flex-shrink: 0;
+  width: 1.1rem;
+  height: 1.1rem;
+  filter: drop-shadow(0 0 6px currentColor);
+}
+
+.os-icon-sm {
+  width: 0.95rem;
+  height: 0.95rem;
+  margin-right: 0.35rem;
+  vertical-align: -0.12em;
+}
+
+.btn-primary .os-icon {
+  filter: drop-shadow(0 0 4px rgba(22, 0, 24, 0.35));
+}
+
 .nsr-platforms {
   list-style: none;
   margin: 0;
@@ -427,6 +452,8 @@ img {
 }
 
 .nsr-platform-name {
+  display: inline-flex;
+  align-items: center;
   font-family: var(--font-display);
   font-size: 0.72rem;
   letter-spacing: 0.14em;

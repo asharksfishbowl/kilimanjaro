@@ -1,11 +1,36 @@
 import { useState } from "react";
 import type { MusicClip, Track } from "../data/sample";
-import { NSR_DOWNLOADS, NSR_RELEASE } from "../data/neonSignal";
+import { NSR_DOWNLOADS, NSR_RELEASE, type NsrDownload } from "../data/neonSignal";
+import { OsIcon } from "./OsIcon";
 
 type Props = {
   tracks: Track[];
   clips: MusicClip[];
 };
+
+function DownloadButton({
+  dl,
+  active,
+  onActivate,
+}: {
+  dl: NsrDownload;
+  active: boolean;
+  onActivate: () => void;
+}) {
+  return (
+    <a
+      className={active ? "btn btn-primary nsr-dl-btn" : "btn btn-ghost nsr-dl-btn"}
+      href={dl.href}
+      download={dl.filename}
+      aria-pressed={active}
+      onPointerDown={onActivate}
+      onClick={onActivate}
+    >
+      <OsIcon id={dl.id} />
+      <span>{dl.label}</span>
+    </a>
+  );
+}
 
 const SPOTIFY_ALBUM = {
   title: "Living from a place of love :)",
@@ -44,37 +69,23 @@ export function Music({ tracks, clips }: Props) {
           <p className="nsr-group-label">Desktop DAW</p>
           <div className="nsr-actions">
             {NSR_DOWNLOADS.filter((dl) => dl.group === "desktop").map((dl) => (
-              <a
+              <DownloadButton
                 key={dl.id}
-                className={
-                  activeDownload === dl.id ? "btn btn-primary" : "btn btn-ghost"
-                }
-                href={dl.href}
-                download={dl.filename}
-                aria-pressed={activeDownload === dl.id}
-                onPointerDown={() => setActiveDownload(dl.id)}
-                onClick={() => setActiveDownload(dl.id)}
-              >
-                {dl.label}
-              </a>
+                dl={dl}
+                active={activeDownload === dl.id}
+                onActivate={() => setActiveDownload(dl.id)}
+              />
             ))}
           </div>
           <p className="nsr-group-label">Mobile player</p>
           <div className="nsr-actions">
             {NSR_DOWNLOADS.filter((dl) => dl.group === "mobile").map((dl) => (
-              <a
+              <DownloadButton
                 key={dl.id}
-                className={
-                  activeDownload === dl.id ? "btn btn-primary" : "btn btn-ghost"
-                }
-                href={dl.href}
-                download={dl.filename}
-                aria-pressed={activeDownload === dl.id}
-                onPointerDown={() => setActiveDownload(dl.id)}
-                onClick={() => setActiveDownload(dl.id)}
-              >
-                {dl.label}
-              </a>
+                dl={dl}
+                active={activeDownload === dl.id}
+                onActivate={() => setActiveDownload(dl.id)}
+              />
             ))}
             <a
               className="btn btn-ghost"
@@ -93,6 +104,7 @@ export function Music({ tracks, clips }: Props) {
               className={activeDownload === dl.id ? "is-active" : undefined}
             >
               <span className="nsr-platform-name">
+                <OsIcon id={dl.id} className="os-icon os-icon-sm" />
                 {dl.platform}
                 {dl.group === "mobile" ? " · mobile" : ""}
               </span>
