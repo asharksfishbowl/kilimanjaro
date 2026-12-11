@@ -148,7 +148,7 @@ export const SAMPLE_SITE: SitePayload = {
       stack: ["Rust", "egui", "Capacitor", "Android", "iOS"],
       year: 2026,
       kind: "App",
-      href: "https://github.com/asharksfishbowl/neon-signal-records/releases/tag/v0.3.5",
+      href: "https://github.com/asharksfishbowl/neon-signal-records/releases/tag/v0.3.6",
     },
     {
       id: "p-swarm-hunter",
