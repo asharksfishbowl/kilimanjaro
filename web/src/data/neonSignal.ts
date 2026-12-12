@@ -33,13 +33,13 @@ const DESCRIPTION =
 
 /** Last packaged fallback (used until GitHub latest loads, or if the API fails). */
 export const NSR_RELEASE: NsrReleaseInfo = {
-  version: "0.3.11",
-  tag: "v0.3.11",
+  version: "0.3.14",
+  tag: "v0.3.14",
   title: "Neon Signal Records",
   tagline: TAGLINE,
   description: DESCRIPTION,
   repoUrl: REPO_URL,
-  releaseUrl: `${REPO_URL}/releases/tag/v0.3.11`,
+  releaseUrl: `${REPO_URL}/releases/tag/v0.3.14`,
 };
 
 const BASE = `${REPO_URL}/releases/download/${NSR_RELEASE.tag}`;
