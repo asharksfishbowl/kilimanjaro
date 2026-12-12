@@ -1,6 +1,12 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { MusicClip, Track } from "../data/sample";
-import { NSR_DOWNLOADS, NSR_RELEASE, type NsrDownload } from "../data/neonSignal";
+import {
+  fetchLatestNsrRelease,
+  NSR_DOWNLOADS,
+  NSR_RELEASE,
+  type NsrDownload,
+  type NsrReleaseInfo,
+} from "../data/neonSignal";
 import { OsIcon } from "./OsIcon";
 
 type Props = {
@@ -49,6 +55,25 @@ function formatDuration(sec: number) {
 export function Music({ tracks, clips }: Props) {
   const listTracks = tracks.filter((t) => t.id !== "t-spotify-album");
   const [activeDownload, setActiveDownload] = useState<string | null>(null);
+  const [release, setRelease] = useState<NsrReleaseInfo>(NSR_RELEASE);
+  const [downloads, setDownloads] = useState<NsrDownload[]>(NSR_DOWNLOADS);
+
+  // Track GitHub latest so asharksfishbowl.com picks up new NSR versions automatically.
+  useEffect(() => {
+    let cancelled = false;
+    fetchLatestNsrRelease()
+      .then((latest) => {
+        if (cancelled) return;
+        setRelease(latest.release);
+        setDownloads(latest.downloads);
+      })
+      .catch(() => {
+        /* keep static fallback */
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   return (
     <section className="section" id="music">
@@ -62,34 +87,38 @@ export function Music({ tracks, clips }: Props) {
 
       <div className="nsr-download" id="neon-signal">
         <div className="nsr-download-copy">
-          <p className="nsr-kicker">Release · {NSR_RELEASE.tag}</p>
-          <h3>{NSR_RELEASE.title}</h3>
-          <p className="nsr-tagline">{NSR_RELEASE.tagline}</p>
-          <p>{NSR_RELEASE.description}</p>
+          <p className="nsr-kicker">Release · {release.tag}</p>
+          <h3>{release.title}</h3>
+          <p className="nsr-tagline">{release.tagline}</p>
+          <p>{release.description}</p>
           <p className="nsr-group-label">Desktop DAW</p>
           <div className="nsr-actions">
-            {NSR_DOWNLOADS.filter((dl) => dl.group === "desktop").map((dl) => (
-              <DownloadButton
-                key={dl.id}
-                dl={dl}
-                active={activeDownload === dl.id}
-                onActivate={() => setActiveDownload(dl.id)}
-              />
-            ))}
+            {downloads
+              .filter((dl) => dl.group === "desktop")
+              .map((dl) => (
+                <DownloadButton
+                  key={dl.id}
+                  dl={dl}
+                  active={activeDownload === dl.id}
+                  onActivate={() => setActiveDownload(dl.id)}
+                />
+              ))}
           </div>
           <p className="nsr-group-label">Mobile DAW</p>
           <div className="nsr-actions">
-            {NSR_DOWNLOADS.filter((dl) => dl.group === "mobile").map((dl) => (
-              <DownloadButton
-                key={dl.id}
-                dl={dl}
-                active={activeDownload === dl.id}
-                onActivate={() => setActiveDownload(dl.id)}
-              />
-            ))}
+            {downloads
+              .filter((dl) => dl.group === "mobile")
+              .map((dl) => (
+                <DownloadButton
+                  key={dl.id}
+                  dl={dl}
+                  active={activeDownload === dl.id}
+                  onActivate={() => setActiveDownload(dl.id)}
+                />
+              ))}
             <a
               className="btn btn-ghost"
-              href={NSR_RELEASE.releaseUrl}
+              href={release.releaseUrl}
               target="_blank"
               rel="noreferrer"
             >
@@ -98,7 +127,7 @@ export function Music({ tracks, clips }: Props) {
           </div>
         </div>
         <ul className="nsr-platforms" aria-label="Supported platforms">
-          {NSR_DOWNLOADS.map((dl) => (
+          {downloads.map((dl) => (
             <li
               key={dl.id}
               className={activeDownload === dl.id ? "is-active" : undefined}
