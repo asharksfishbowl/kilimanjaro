@@ -132,6 +132,22 @@ export function Music({ tracks, clips }: Props) {
             >
               Report an issue
             </a>
+            <a
+              className="btn btn-ghost"
+              href={release.repoUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              View on GitHub
+            </a>
+            <a
+              className="btn btn-ghost"
+              href="https://github.com/sponsors/asharksfishbowl"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Donate / Sponsor
+            </a>
           </div>
           <p className="nsr-update-note">
             Desktop and mobile apps check GitHub for new builds on launch — use Settings → About →
