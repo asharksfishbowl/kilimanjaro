@@ -402,6 +402,13 @@ img {
   gap: 0.75rem;
 }
 
+.nsr-update-note {
+  margin: 0.85rem 0 0 !important;
+  max-width: 52ch !important;
+  font-size: 0.9rem;
+  color: var(--muted, #a998c4) !important;
+}
+
 .nsr-dl-btn {
   display: inline-flex;
   align-items: center;

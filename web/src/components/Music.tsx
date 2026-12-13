@@ -124,7 +124,19 @@ export function Music({ tracks, clips }: Props) {
             >
               All releases
             </a>
+            <a
+              className="btn btn-ghost"
+              href="https://github.com/asharksfishbowl/neon-signal-records/issues/new?labels=bug&title=Feedback%20from%20asharksfishbowl.com"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Report an issue
+            </a>
           </div>
+          <p className="nsr-update-note">
+            Desktop and mobile apps check GitHub for new builds on launch — use Settings → About →
+            Check for updates, or grab the latest download here after each release.
+          </p>
         </div>
         <ul className="nsr-platforms" aria-label="Supported platforms">
           {downloads.map((dl) => (
