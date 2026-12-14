@@ -31,15 +31,16 @@ const TAGLINE = "Desktop DAW · full mobile DAW";
 const DESCRIPTION =
   "Same session workflow on phone and desktop — Session, Arrangement, Generate with desktop grooves + motif/harmony/bass voicing, FluidSynth-timed FluidR3, Web MIDI, Piano, Push, Devices, Levels, bounce WAV.";
 
-/** Last packaged fallback (used until GitHub latest loads, or if the API fails). */
+/** Last packaged fallback (used until GitHub latest loads, or if the API fails).
+ * Keep this equal to the newest GitHub release tag — do not invent versions. */
 export const NSR_RELEASE: NsrReleaseInfo = {
-  version: "0.3.11",
-  tag: "v0.3.11",
+  version: "0.3.16",
+  tag: "v0.3.16",
   title: "Neon Signal Records",
   tagline: TAGLINE,
   description: DESCRIPTION,
   repoUrl: REPO_URL,
-  releaseUrl: `${REPO_URL}/releases/tag/v0.3.11`,
+  releaseUrl: `${REPO_URL}/releases/tag/v0.3.16`,
 };
 
 const BASE = `${REPO_URL}/releases/download/${NSR_RELEASE.tag}`;
