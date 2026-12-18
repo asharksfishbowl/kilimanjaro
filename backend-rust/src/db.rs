@@ -241,13 +241,19 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
     }
 
     let nodes = [
-        ("n-cos", "Colorado Springs", "home", -104.8214, 38.8339, 1.0),
-        ("n-la", "Los Angeles", "music", -118.2437, 34.0522, 0.85),
-        ("n-nyc", "New York", "collab", -74.006, 40.7128, 0.7),
-        ("n-tokyo", "Tokyo", "inspiration", 139.6917, 35.6895, 0.9),
-        ("n-kili", "Kilimanjaro", "summit", 37.3556, -3.0674, 1.0),
-        ("n-berlin", "Berlin", "synth", 13.405, 52.52, 0.75),
-        ("n-miami", "Miami", "neon", -80.1918, 25.7617, 0.8),
+        ("n-cos", "Fishbowl Core", "hub", -104.8214, 38.8339, 1.0),
+        ("n-la", "Pacific Relay", "relay", -118.2437, 34.0522, 0.85),
+        ("n-nyc", "Atlantic Swarm", "swarm", -74.006, 40.7128, 0.72),
+        ("n-sao", "São Paulo Mesh", "swarm", -46.6333, -23.5505, 0.68),
+        ("n-lon", "London Relay", "relay", -0.1276, 51.5072, 0.8),
+        ("n-berlin", "Berlin Swarm", "swarm", 13.405, 52.52, 0.75),
+        ("n-lagos", "Lagos Node", "swarm", 3.3792, 6.5244, 0.64),
+        ("n-kili", "Kilimanjaro Sink", "summit", 37.3556, -3.0674, 1.0),
+        ("n-mumbai", "Mumbai Relay", "relay", 72.8777, 19.076, 0.78),
+        ("n-sg", "Singapore Mesh", "swarm", 103.8198, 1.3521, 0.82),
+        ("n-tokyo", "Tokyo Swarm", "swarm", 139.6917, 35.6895, 0.9),
+        ("n-syd", "Sydney Sink", "sink", 151.2093, -33.8688, 0.7),
+        ("n-miami", "Miami Relay", "relay", -80.1918, 25.7617, 0.76),
     ];
     for n in nodes {
         conn.execute(
@@ -258,11 +264,18 @@ pub fn seed_if_empty(conn: &Connection) -> Result<(), DbError> {
     }
 
     let arcs = [
-        ("a1", -104.8214, 38.8339, 37.3556, -3.0674, "Climb to the summit"),
-        ("a2", -104.8214, 38.8339, -118.2437, 34.0522, "Music drops"),
-        ("a3", -118.2437, 34.0522, 139.6917, 35.6895, "Night signals"),
-        ("a4", 13.405, 52.52, -80.1918, 25.7617, "Synthwave circuit"),
-        ("a5", -74.006, 40.7128, -104.8214, 38.8339, "Studio collabs"),
+        ("a1", -104.8214, 38.8339, 37.3556, -3.0674, "Core → Kilimanjaro sink"),
+        ("a2", -104.8214, 38.8339, -118.2437, 34.0522, "Core → Pacific relay"),
+        ("a3", -118.2437, 34.0522, 139.6917, 35.6895, "Pacific → Tokyo swarm"),
+        ("a4", 13.405, 52.52, -80.1918, 25.7617, "Berlin ↔ Miami mesh"),
+        ("a5", -74.006, 40.7128, -104.8214, 38.8339, "Atlantic → Core"),
+        ("a6", -0.1276, 51.5072, 72.8777, 19.076, "London → Mumbai hop"),
+        ("a7", 72.8777, 19.076, 103.8198, 1.3521, "Mumbai → Singapore"),
+        ("a8", 103.8198, 1.3521, 151.2093, -33.8688, "Singapore → Sydney sink"),
+        ("a9", -46.6333, -23.5505, 3.3792, 6.5244, "São Paulo → Lagos"),
+        ("a10", 3.3792, 6.5244, 37.3556, -3.0674, "Lagos → Kilimanjaro"),
+        ("a11", 139.6917, 35.6895, 103.8198, 1.3521, "Tokyo → Singapore"),
+        ("a12", -80.1918, 25.7617, -46.6333, -23.5505, "Miami → São Paulo"),
     ];
     for a in arcs {
         conn.execute(

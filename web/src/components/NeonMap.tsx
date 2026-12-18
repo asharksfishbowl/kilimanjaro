@@ -31,21 +31,21 @@ export function NeonMap({ nodes, arcs }: Props) {
       <div className="section-head">
         <h2>Neon Map</h2>
         <p>
-          deck.gl hexbins, great-circle arcs, and pulsing nodes — from Colorado Springs
-          to Kilimanjaro and the synthwave circuit.
+          A spinning globe of Fishbowl bot networks — swarm hubs, relay hops, and
+          great-circle links from Colorado Springs to Kilimanjaro.
         </p>
       </div>
-      <div className="map-wrap">
+      <div className="map-wrap map-wrap-globe">
         {active ? (
           <Suspense
             fallback={
-              <div className="map-placeholder">Spinning up neon layers…</div>
+              <div className="map-placeholder">Spinning up the bot globe…</div>
             }
           >
             <NeonMapCanvas nodes={nodes} arcs={arcs} />
           </Suspense>
         ) : (
-          <div className="map-placeholder">Scroll to ignite the neon map</div>
+          <div className="map-placeholder">Scroll to ignite the bot globe</div>
         )}
       </div>
     </section>

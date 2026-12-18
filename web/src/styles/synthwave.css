@@ -838,6 +838,16 @@ img {
   background: #05010c;
 }
 
+.map-wrap-globe {
+  height: min(78vh, 640px);
+  background:
+    radial-gradient(circle at 50% 48%, rgba(45, 226, 230, 0.08), transparent 42%),
+    radial-gradient(circle at 50% 50%, #12081f, #05010c 70%);
+  box-shadow:
+    0 0 40px rgba(45, 226, 230, 0.18),
+    inset 0 0 60px rgba(185, 103, 255, 0.12);
+}
+
 .map-placeholder {
   display: grid;
   place-items: center;
@@ -1219,6 +1229,10 @@ img {
   .map-wrap {
     height: min(55vh, 380px);
     margin-inline: -0.15rem;
+  }
+
+  .map-wrap-globe {
+    height: min(62vh, 460px);
   }
 
   .map-caption {

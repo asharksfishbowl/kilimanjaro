@@ -11,7 +11,7 @@ Synthwave portfolio site for **A Shark's Fishbowl** / ASF Studios — businesses
 | API | **Rust** (Axum) + **Python** (FastAPI) |
 | Database | **SQLite** (`data/kilimanjaro.db`) |
 | Hero | **Three.js** synthwave sun + perspective grid + Kibo/Mawenzi ridge (SVG fallback when reduced-motion) |
-| Viz | **deck.gl** hexbins, arcs, pulsing scatter + MapLibre dark basemap |
+| Viz | **deck.gl** spinning globe — land, bot-network arcs, pulsing swarm nodes |
 | Games | **Fighter RPG Showdown 3D** nested at `/arena/` (built from [fighter-rpg-showdown-3d](https://github.com/asharksfishbowl/fighter-rpg-showdown-3d) in CI; `/fighter/` redirects there) |
 
 ## Quick start
@@ -50,7 +50,7 @@ Serves `/api/media` (YouTube + music clips).
 1. **Hero** — Three.js neon sun + perspective grid + Kilimanjaro ridge + neon brand
 2. **Businesses** — Fishbowl studio, Precious Plastic, courses, Neon Signal Records
 3. **Portfolio** — selected climbs and tools
-4. **Neon Map** — deck.gl showcase (Colorado Springs → Kilimanjaro circuit)
+4. **Neon Map** — spinning deck.gl globe of Fishbowl bot networks (hubs, relays, swarm hops)
 5. **YouTube** — curated channel drops
 6. **Music** — tracklist with EQ-style motion
 7. **Contact** — posts to the Rust API (falls back gracefully offline)
